@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>WolfApi — sbyuxD</title>
+  <title>JekaApi — Jekatanya</title>
 
-  <meta name="description" content="simple lightweight api base made by sbyuxD" />
-  <meta property="og:title" content="WolfApi — sbyuxD" />
-  <meta property="og:description" content="simple lightweight api base made by sbyuxD" />
-  <meta property="og:image" content="/media/ZEPH.jpg" />
+  <meta name="description" content="simple lightweight api base made by Jekatanya" />
+  <meta property="og:title" content="JekaApi — Jekatanya" />
+  <meta property="og:description" content="simple lightweight api base made by Jekatanya" />
+  <meta property="og:image" content="/media/logo.svg" />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="/media/ZEPH.jpg" />
+  <meta name="twitter:image" content="/media/logo.svg" />
 
-  <link rel="icon" type="image/jpeg" href="/media/ZEPH.jpg" />
+  <link rel="icon" type="image/svg+xml" href="/media/logo.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -251,8 +251,8 @@
         aria-expanded="false"
       >
         <div class="flex items-center gap-2.5 min-w-0">
-          <img src="/media/ZEPH.jpg" alt="WolfApi" class="w-7 h-7 rounded-full object-cover border border-white/20 shrink-0" />
-          <span class="font-bold text-xs tracking-wide text-white font-mono truncate">WolfApi</span>
+          <img src="/media/logo.svg" alt="JekaApi" class="w-7 h-7 rounded-full object-cover border border-white/20 shrink-0" />
+          <span class="font-bold text-xs tracking-wide text-white font-mono truncate">JekaApi</span>
         </div>
         <div class="w-6 h-6 rounded-full bg-white/5 flex items-center justify-center text-white/60 shrink-0">
           <svg class="w-3.5 h-3.5 island-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
@@ -296,7 +296,7 @@
             </button>
 
             <a
-              href="https://wa.me/628895307489"
+              href="https://wa.me/6287885106388"
               target="_blank"
               rel="noopener noreferrer"
               onclick="closeIsland()"
@@ -312,7 +312,7 @@
             </a>
 
             <a
-              href="https://github.com/sbyuxD/wolf-api"
+              href="https://github.com/jekatanya/jeka-api"
               target="_blank"
               rel="noopener noreferrer"
               onclick="closeIsland()"
@@ -342,10 +342,10 @@
           <span>Bun REST Engine • Ready</span>
         </div>
         <h1 class="font-serif text-5xl sm:text-6xl text-cream-title tracking-tight leading-none">
-          WolfApi
+          JekaApi
         </h1>
         <p class="text-cream-body text-sm sm:text-base leading-relaxed font-medium max-w-md mx-auto">
-          Simple lightweight API base made by sbyuxD. Dirancang cepat, bersih, dan langsung siap diuji.
+          Simple lightweight API base made by Jekatanya. Dirancang cepat, bersih, dan langsung siap diuji.
         </p>
       </section>
 
@@ -356,7 +356,7 @@
               <span class="w-3 h-3 rounded-full bg-[#EF4444]/90 inline-block"></span>
               <span class="w-3 h-3 rounded-full bg-[#F59E0B]/90 inline-block"></span>
               <span class="w-3 h-3 rounded-full bg-[#10B981]/90 inline-block"></span>
-              <span class="ml-2 text-xs font-mono font-medium text-white/45">root@sbyuxD:~# (bun)</span>
+              <span class="ml-2 text-xs font-mono font-medium text-white/45">root@Jekatanya:~# (bun)</span>
             </div>
 
             <button
@@ -586,9 +586,20 @@
   </div>
 
   <footer class="border-t border-cream-border py-8 px-6 bg-cream-50 mt-auto">
-    <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-xs font-mono text-cream-muted">
-      <div>WolfApi Engine</div>
-      <div>© 2026 sbyuxD. All rights reserved.</div>
+    <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-xs font-mono text-cream-muted text-center sm:text-left">
+      <div class="flex flex-col sm:flex-row items-center gap-1 sm:gap-3">
+        <span>JekaApi Engine</span>
+        <span>
+          Based on
+          <a
+            href="https://github.com/sbyuxD/wolf-api"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-accent-clay hover:text-accent-clayHover underline underline-offset-2 transition-colors"
+          >WolfApi by sbyuxD</a>
+        </span>
+      </div>
+      <div>© 2026 Jekatanya. All rights reserved.</div>
     </div>
   </footer>
 
@@ -744,7 +755,7 @@
       if (!(await typeTerminalLine("[  OK  ] Hot-Reload Plugin Registry Synchronized", runId, 3))) return;
       commitTerminalLine("text-emerald-400 font-mono");
 
-      if (!(await typeTerminalLine("root@sbyuxD:~# wolfapi scan --routes", runId, 2))) return;
+      if (!(await typeTerminalLine("root@Jekatanya:~# jekaapi scan --routes", runId, 2))) return;
       commitTerminalLine("text-white font-bold");
 
       const categories = Object.keys(registry);
@@ -763,7 +774,7 @@
       if (!(await typeTerminalLine(`[INFO] ${totalLoaded} endpoints active across ${categories.length} categories`, runId, 3))) return;
       commitTerminalLine("text-white font-bold");
 
-      if (!(await typeTerminalLine("root@sbyuxD:~# listening", runId, 2))) return;
+      if (!(await typeTerminalLine("root@Jekatanya:~# listening", runId, 2))) return;
       commitTerminalLine("text-white/40");
     };
 
